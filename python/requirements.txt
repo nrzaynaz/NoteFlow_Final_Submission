@@ -1,0 +1,6 @@
+numpy
+sounddevice
+python-osc
+pygame
+scikit-learn
+joblib
