@@ -100,3 +100,5 @@ Wekinator is configured as a two-class classifier:
 ## Prototype limitations
 
 This is not a professional violin tutor. The pitch detector works best in a quiet environment, and the wrist classifier depends on stable lighting and camera position. The goal is to show a working creative-computing prototype with clear sensing, learning, communication, and feedback behavior.
+
+Note: sensing_practice.py requires microphone/audio device access. It may not run correctly inside the Crownlabs VM if no ALSA/default audio device is available. In that case, run it locally on a machine with microphone/audio support.
